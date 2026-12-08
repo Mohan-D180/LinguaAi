@@ -6,6 +6,7 @@
 .settings-panel .voice-preference{display:grid;gap:9px;border-top:1px solid #f0f1f5;padding:15px 0;font-size:11px;color:#737a8e;font-weight:600}.settings-panel .voice-preference select{height:39px;border:1px solid #e9eaf1;border-radius:8px;background:white;padding:0 10px;color:#545b70;font-size:11px;outline:none}.voice-preference small{color:#999eae;font-size:10px;font-weight:400}.voice-preference .secondary-btn{justify-self:start}
 .password-field{position:relative;display:flex}
 .password-field input{width:100%;padding-right:74px!important}
+.character-count{display:block;text-align:right;font-size:8px;color:#b0b4c0;margin-top:3px}
 .password-toggle{position:absolute;right:8px;top:50%;transform:translateY(-50%);height:31px;border:0;background:transparent;color:#7565e3;display:flex;align-items:center;gap:5px;font-size:10px;font-weight:700;padding:0 4px}
 .password-toggle:hover{color:#5d4ed0}
 .voice-modal-backdrop{position:fixed;inset:0;z-index:20;background:#17162ca8;display:grid;place-items:center;padding:18px}.voice-modal{width:min(720px,100%);height:min(680px,90vh);background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 20px 70px #17162c55;display:flex;flex-direction:column}.voice-modal-heading{padding:16px 20px;display:flex;align-items:flex-start;justify-content:space-between;border-bottom:1px solid #eff0f5}.voice-modal-heading h2{font:700 15px Manrope;margin:0;color:#30344b}.voice-modal-heading p{font-size:10px;color:#969bad;margin:5px 0 0}.voice-modal iframe{width:100%;height:100%;border:0;background:#fff}
